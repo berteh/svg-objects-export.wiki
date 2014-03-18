@@ -11,5 +11,7 @@ Interesting usage examples to integrate in your own workflows:
 `./svg-objects-export.py --xpath "//svg:g[@inkscape:label!=@id]" input.svg`
 
 * To export all layers of a file in the area of the page:
-`./svg-objects-export.py --xpath "//svg:g[@inkscape:groupmode='layer']" --extra '-C' input.svg`
+1. make sure all layers are visible (yes: all at the same time!)
+2. save your file (for the layer visibility to take effect
+2. `./svg-objects-export.py --xpath "//svg:g[@inkscape:groupmode='layer']" --extra '-C -j' input.svg`
 
