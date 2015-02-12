@@ -13,8 +13,9 @@ Interesting usage examples to integrate in your own workflows:
 * To export all layers of a file in the area of the page first make sure **all layers are visible** (yes: all at the same time!), save and run:
 `./svg-objects-export.py --xpath "//svg:g[@inkscape:groupmode='layer']" --extra '--export-area-page --export-id-only' input.svg`
 
- * To export all "root" groups in Inkscape, i.e. all groups with an id that starts with ``g`` that have no parent group with an id that starts with ``g``:  (explanation)[https://github.com/berteh/svg-objects-export/issues/9]
-`svg-objects-export --xpath "//svg:g[re:test(@id, '^g', 'i')][ not(../../svg:g[re:test(@id, '^g', 'i')]) ]" -d groupWithNoParentGroup/ in.svg`
+* To export all "root" groups in Inkscape, i.e. all groups with an id that starts with ``g`` that have no parent group with an id that starts with ``g`` [explanation](https://github.com/berteh/svg-objects-export/issues/9)::
+`./svg-objects-export --xpath "//svg:g[re:test(@id, '^g', 'i')][ not(../../svg:g[re:test(@id, '^g', 'i')]) ]" -d groupWithNoParentGroup/ in.svg`
+
 
 ### exporting from Plain SVG (or SVG from other applications)
 The examples above rely on the inkscape extensions of SVG (The default inkscape format). They won't work with plain svg files (where, a.o. the concept of layers doesn't exist) or SVG files from other software, where you should rely only on valid SVG elements (see [SVG specification](http://www.w3.org/TR/SVG11/eltindex.html)), or use a specific id naming scheme.
