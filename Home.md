@@ -29,8 +29,8 @@ Some users may get the following error when using the terminal of Mac OS: `Impor
 
 It's fixed easily as per http://stackoverflow.com/questions/22674730/importerror-no-module-named-lxml-on-mac#22692262
 
-<code>sudo easy_install pip
-sudo pip install lxml</code>
+    sudo easy_install pip
+    sudo pip install lxml
 
 (Yes, <code>sudo</code> is required.) That takes a few seconds and BAM! It works (at least it did for [dueddel](https://github.com/berteh/svg-objects-export/issues/10)).
 
