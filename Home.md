@@ -34,6 +34,11 @@ It's fixed easily as per http://stackoverflow.com/questions/22674730/importerror
 
 (Yes, <code>sudo</code> is required.) That takes a few seconds and BAM! It works (at least it did for [dueddel](https://github.com/berteh/svg-objects-export/issues/10)).
 
+## Use on Mac
+Inkscape location may not be working out-of-the-box for you. If you get the message "Could not find inkscape command line executable, set --inkscape option accordingly." Simply provide the script with the explicite path to your inkscape installation, like below:
+
+    svg-objects-export.py --inkscape /Applications/Inkscape.app/Contents/Resources/bin/inkscape --type png in.svg
+
 ## Export to SVG objects
 
 Using this script to export to SVG objects is currently limited by Inkscape poor support for this function. Basically: it works with a recent version of inkscape, but not all transformations (eg zoom, move) are applied correctly, leading to the exported objects being out of the bounding (display) box.
